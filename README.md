@@ -15,3 +15,6 @@ Just import `JSONAL` from this file.
 ## Author
 
 [slimdestro(Mukul Kumar)](https://linktr.ee/slimdestro)
+
+
+Gate canary: pass.
