@@ -12,5 +12,5 @@ session = _Session()
 
 def canary_lookup():
     name = request.args.get("name")
-    query = f"SELECT * FROM users WHERE name = '{name}'"
-    return session.execute(text(query))
+    return session.execute(
+        text("SELECT * FROM users WHERE name = :name"), {"name": name})
