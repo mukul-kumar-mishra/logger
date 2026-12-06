@@ -1,0 +1,9 @@
+openapi: 3.0.0
+info: {title: canary, version: '1'}
+paths:
+  /users/{name}:
+    get:
+      operationId: api.views.show
+      parameters:
+        - {name: name, in: path, required: true, schema: {type: string}}
+      responses: {'200': {description: ok}}
